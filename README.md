@@ -1,7 +1,7 @@
 <div>
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=henriqueneo&show_icons=true&theme=dark&locale=pt-br"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=henriqueneo&show_icons=true&theme=default&locale=pt-br"/>
 
-<img height="209em" width="500em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=henriqueneo&layout=compact&theme=dark&locale=pt-br&card_width=300"/>
+<img height="209em" width="500em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=henriqueneo&layout=compact&theme=default&locale=pt-br&card_width=300"/>
 </div>
 <div style="display: inline_block"><br>
   <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
