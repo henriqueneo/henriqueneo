@@ -5,7 +5,7 @@
 
 ## 📊 Minhas estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=henriqueneo&show_icons=true&theme=tokyonight&include_all_commits=true)
 
 ## 💻 Linguagens mais utilizadas
 
